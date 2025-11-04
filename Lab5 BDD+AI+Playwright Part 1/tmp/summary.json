@@ -1,0 +1,36 @@
+{
+  "title": "WebDriver | Login Portal",
+  "meta_description": "Free Online (Interaction) Training Platform. Enhance yours skills within Automation Testing (Selenium WebDriver), Complicated Tasks & Framework Design…",
+  "headings": [],
+  "forms": [
+    {
+      "action": null,
+      "method": "get",
+      "inputs": [
+        {
+          "tag": "input",
+          "name": null,
+          "type": "text",
+          "placeholder": "Username",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "name": null,
+          "type": "password",
+          "placeholder": "Password",
+          "required": false
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Login",
+          "type": "submit",
+          "name": null
+        }
+      ]
+    }
+  ],
+  "links": [],
+  "snippet": "Login"
+}
