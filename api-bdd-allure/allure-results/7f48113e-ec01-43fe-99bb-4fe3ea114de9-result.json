@@ -1,0 +1,133 @@
+{
+  "name": "Create a bin with invalid email format",
+  "status": "failed",
+  "statusDetails": {
+    "message": "AssertionError: Expected non-200, got 200\n",
+    "trace": "  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\model.py\", line 1991, in run\n    match.run(runner.context)\n  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\matchers.py\", line 105, in run\n    self.func(context, *args, **kwargs)\n  File \"features\\steps\\jsonbin_api_steps.py\", line 36, in step_impl\n    assert context.response.status_code != 200, f\"Expected non-200, got {context.response.status_code}\"\n"
+  },
+  "steps": [
+    {
+      "name": "Given I have a valid JSONBin API key",
+      "status": "passed",
+      "start": 1763112939292,
+      "stop": 1763112939295
+    },
+    {
+      "name": "When I create a new bin with data",
+      "status": "passed",
+      "attachments": [
+        {
+          "name": ".table",
+          "source": "d44d72ce-b7d2-4544-90f3-3c4f6fcacdd4-attachment.csv",
+          "type": "text/csv"
+        }
+      ],
+      "start": 1763112939295,
+      "stop": 1763112939766
+    },
+    {
+      "name": "Then the response status should not be 200",
+      "status": "failed",
+      "statusDetails": {
+        "message": "AssertionError: Expected non-200, got 200\n",
+        "trace": "  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\model.py\", line 1991, in run\n    match.run(runner.context)\n  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\matchers.py\", line 105, in run\n    self.func(context, *args, **kwargs)\n  File \"features\\steps\\jsonbin_api_steps.py\", line 36, in step_impl\n    assert context.response.status_code != 200, f\"Expected non-200, got {context.response.status_code}\"\n"
+      },
+      "start": 1763112939766,
+      "stop": 1763112939767,
+      "attachments": [
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "7f48113e-ec01-43fe-99bb-4fe3ea114de9-result_failure.png",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "start": 1763112939290,
+  "stop": 1763112939773,
+  "uuid": "856a24d1-1a20-49a1-8b33-e44ea846a483",
+  "historyId": "5a08ae34977772fb842cde096d1b0d94",
+  "fullName": "JSONBin Public API CRUD: Create a bin with invalid email format",
+  "labels": [
+    {
+      "name": "severity",
+      "value": "normal"
+    },
+    {
+      "name": "tag",
+      "value": "tag1"
+    },
+    {
+      "name": "feature",
+      "value": "JSONBin Public API CRUD"
+    },
+    {
+      "name": "framework",
+      "value": "behave"
+    },
+    {
+      "name": "language",
+      "value": "cpython3"
+    }
+  ],
+  "titlePath": [
+    "features",
+    "api",
+    "JSONBin Public API CRUD"
+  ]
+}

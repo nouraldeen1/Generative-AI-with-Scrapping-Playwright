@@ -9,7 +9,7 @@ import argparse
 import os
 import json
 
-URL = "https://webdriveruniversity.com/Login-Portal/index.html"
+URL = "https://web-staging.salamride.ca/"
 HEADERS = {
     'User-Agent': (
         'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '

@@ -1,0 +1,133 @@
+{
+  "name": "Create a bin with missing required fields",
+  "status": "failed",
+  "statusDetails": {
+    "message": "AssertionError: Expected non-200, got 200\n",
+    "trace": "  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\model.py\", line 1991, in run\n    match.run(runner.context)\n  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\matchers.py\", line 105, in run\n    self.func(context, *args, **kwargs)\n  File \"features\\steps\\jsonbin_api_steps.py\", line 36, in step_impl\n    assert context.response.status_code != 200, f\"Expected non-200, got {context.response.status_code}\"\n"
+  },
+  "steps": [
+    {
+      "name": "Given I have a valid JSONBin API key",
+      "status": "passed",
+      "start": 1763112938770,
+      "stop": 1763112938774
+    },
+    {
+      "name": "When I create a new bin with data",
+      "status": "passed",
+      "attachments": [
+        {
+          "name": ".table",
+          "source": "434828f5-ba34-4c4c-9781-346e3fd0332c-attachment.csv",
+          "type": "text/csv"
+        }
+      ],
+      "start": 1763112938774,
+      "stop": 1763112939259
+    },
+    {
+      "name": "Then the response status should not be 200",
+      "status": "failed",
+      "statusDetails": {
+        "message": "AssertionError: Expected non-200, got 200\n",
+        "trace": "  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\model.py\", line 1991, in run\n    match.run(runner.context)\n  File \"D:\\lab5_Nour4220145\\api-bdd-allure\\venv\\lib\\site-packages\\behave\\matchers.py\", line 105, in run\n    self.func(context, *args, **kwargs)\n  File \"features\\steps\\jsonbin_api_steps.py\", line 36, in step_impl\n    assert context.response.status_code != 200, f\"Expected non-200, got {context.response.status_code}\"\n"
+      },
+      "start": 1763112939260,
+      "stop": 1763112939283,
+      "attachments": [
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        },
+        {
+          "name": "screenshot",
+          "source": "b2e30b85-e313-4457-883a-0f13be997f9d-result_failure.png",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "start": 1763112938768,
+  "stop": 1763112939287,
+  "uuid": "14881b05-91eb-467c-afe1-9bb1dae5629c",
+  "historyId": "def817f4525d8ac44f5304b22aeaeb9a",
+  "fullName": "JSONBin Public API CRUD: Create a bin with missing required fields",
+  "labels": [
+    {
+      "name": "severity",
+      "value": "normal"
+    },
+    {
+      "name": "tag",
+      "value": "tag1"
+    },
+    {
+      "name": "feature",
+      "value": "JSONBin Public API CRUD"
+    },
+    {
+      "name": "framework",
+      "value": "behave"
+    },
+    {
+      "name": "language",
+      "value": "cpython3"
+    }
+  ],
+  "titlePath": [
+    "features",
+    "api",
+    "JSONBin Public API CRUD"
+  ]
+}
